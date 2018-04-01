@@ -20,7 +20,7 @@ The syntax is just an XML. The document should not be surrounded by `<?xml` tag.
 
 ## Values
 
-[[Values]]
+[[Usage Values]]
 
 ## Nodes
 
