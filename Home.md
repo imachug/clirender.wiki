@@ -16,4 +16,4 @@ Using git: `git clone https://github.com/imachug/clirender`.
 
 ## Nodes
 
-[[`&lt;Rect&gt;`|Nodes Rect]]
+[[&lt;Rect&gt;|Nodes Rect]]
