@@ -36,4 +36,4 @@ Example: *Draw a yellow rectangle next to a red rectangle, both inside a green r
 
 ---
 
-See also: [[Nodes Switch]]
+See also: [[&lt;Switch&gt;|Nodes Switch]]
