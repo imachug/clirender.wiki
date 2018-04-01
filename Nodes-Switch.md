@@ -63,3 +63,7 @@ Example:
     <Rect width="stretch" height="5" bg="blue" />
 </StackPanel>
 ```
+
+---
+
+See also: [[Nodes StackPanel]]
