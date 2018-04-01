@@ -18,19 +18,14 @@ layout.render()
 The syntax is just an XML. The document should not be surrounded by `<?xml` tag. If absolutely necessary, it can be surrounded by `<Container>` and `</Container>`.
 
 
-## Values
+## Docs
 
-[[Values|Usage Values]]
-
-## Nodes
-
-- [[&lt;Rect&gt;|Nodes Rect]]
-- [[&lt;StackPanel&gt;|Nodes StackPanel]]
-- [[&lt;Switch&gt;|Nodes Switch]]
-- [[&lt;Text&gt;|Nodes Text]]
-- [[&lt;Container&gt;|Nodes Container]]
-- [[&lt;AlignRight&gt;|Nodes AlignRight]]
-
-## Defines
-
-[[Defines|Usage Defines]]
+- [[Values|Usage Values]]
+- Nodes
+  * [[&lt;Rect&gt;|Nodes Rect]]
+  * [[&lt;StackPanel&gt;|Nodes StackPanel]]
+  * [[&lt;Switch&gt;|Nodes Switch]]
+  * [[&lt;Text&gt;|Nodes Text]]
+  * [[&lt;Container&gt;|Nodes Container]]
+  * [[&lt;AlignRight&gt;|Nodes AlignRight]]
+- [[Defines|Usage Defines]]
