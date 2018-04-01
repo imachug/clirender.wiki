@@ -13,3 +13,7 @@ Using git: `git clone https://github.com/imachug/clirender`.
 ## Usage
 
 [[Usage]]
+
+## Nodes
+
+[[`&lt;Rect&gt;`|Nodes Rect]]
