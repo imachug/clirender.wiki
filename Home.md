@@ -1,5 +1,3 @@
-# CLI render
-
 `clirender` is a Python library for rendering GUI in command line. This is **not** a library for rendering windows but for rendering full-screen applications.
 
 
