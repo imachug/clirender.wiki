@@ -66,4 +66,4 @@ Example:
 
 ---
 
-See also: [[Nodes StackPanel]]
+See also: [[&lt;StackPanel&gt;|Nodes StackPanel]]
