@@ -10,6 +10,4 @@ Using pip: `pip install clirender`.
 Using git: `git clone https://github.com/imachug/clirender`.
 
 
-## Usage
-
-[[Usage]]
+## [[Usage]]
