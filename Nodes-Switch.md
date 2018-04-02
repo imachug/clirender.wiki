@@ -1,3 +1,5 @@
+# clirender / Nodes / &lt;Switch&gt;
+
 `<Switch />` can be used inside `<StackPanel>` only. After several nodes were rendered along the main axis, `<Switch />` will return to the beginning of the main axis and jump down along the alternate axis.
 
 Example: *Draw red and green rectangles on the first row and blue and yellow rectangles in the second row*
