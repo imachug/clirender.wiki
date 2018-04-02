@@ -20,7 +20,7 @@ The syntax is just an XML. The document should not be surrounded by `<?xml` tag.
 ## Docs
 
 - [[Values|Usage Values]]
-- Nodes
+- [[Nodes]]
   * [[&lt;Rect&gt;|Nodes Rect]]
   * [[&lt;StackPanel&gt;|Nodes StackPanel]]
   * [[&lt;Switch&gt;|Nodes Switch]]
