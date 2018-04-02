@@ -8,7 +8,7 @@ Libraries can add more nodes, generators, slots, syntax or whatever.
 
 ## Library list
 
-- [[Libraries Conditional|Conditional]]
-- [[Libraries KeyPress|KeyPress]]
-- [[Libraries Loops|Loops]]
-- [[Libraries TabSwitch|TabSwitch]]
+- [[Conditional|Libraries Conditional]]
+- [[KeyPress|Libraries KeyPress]]
+- [[Loops|Libraries Loops]]
+- [[TabSwitch|Libraries TabSwitch]]
