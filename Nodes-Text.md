@@ -1,4 +1,4 @@
-# [[clirender|Home]] / [[Nodes]] / &lt;Text&gt;
+# [[clirender|Home]] / [[Usage]] / [[Nodes]] / &lt;Text&gt;
 
 `<Text>` is a text container.
 
