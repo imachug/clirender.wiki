@@ -1,4 +1,4 @@
-# [clirender|Home] / [[Usage]] / [[Libraries]] / TabSwitch
+# [[clirender|Home]] / [[Usage]] / [[Libraries]] / TabSwitch
 
 ```xml
 <Use lib="TabSwitch" />
