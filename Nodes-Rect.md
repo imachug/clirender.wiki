@@ -1,4 +1,4 @@
-# [[clirender|Home]] / [[Nodes]] / &lt;Rect&gt;
+# [[clirender|Home]] / [[Usage]] / [[Nodes]] / &lt;Rect&gt;
 
 `<Rect />` can be used for rendering rectangles.
 
