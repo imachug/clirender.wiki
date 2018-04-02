@@ -1,3 +1,5 @@
+# clirender / Nodes / &lt;StackPanel&gt;
+
 `<StackPanel>` is a container.
 
 Attributes:
