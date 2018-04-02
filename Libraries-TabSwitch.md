@@ -45,6 +45,6 @@ When you press <kbd>TAB</kbd>, `True` jumps to the next button. You should usual
 ---
 
 - Dependencies:
-  * KeyPress
+  * [[KeyPress|Libraries KeyPress]]
 - Dependents:
 None
