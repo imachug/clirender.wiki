@@ -1,3 +1,5 @@
+# clirender / Nodes / &lt;Text&gt;
+
 `<Text>` is a text container.
 
 Attributes:
