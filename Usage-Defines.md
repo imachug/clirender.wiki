@@ -1,3 +1,5 @@
+# clirender / Usage / Defines
+
 When some code is used several times, one may want to use `include` directive or something like that. `clirender` has *defines* for this case.
 
 The simpliest define looks like this:
