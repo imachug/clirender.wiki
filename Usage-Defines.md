@@ -127,3 +127,5 @@ Using slots for nodes and text is awesome, but what about e.g. colors?
 ```
 
 We can define the slot as usual and use `:attr="slot"` structure which will set the value of `attr` to the value of slot `slot`.
+
+The `:attr="value"` syntax may also be used for expressions, e.g. `:bg="'#' + 'AB' + 'C'"`.
