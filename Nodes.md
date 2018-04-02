@@ -1,4 +1,4 @@
-# [[clirender|Home]] / Nodes
+# [[clirender|Home]] / [[Usage]] / Nodes
 
 - [[&lt;Rect&gt;|Nodes Rect]]
 - [[&lt;StackPanel&gt;|Nodes StackPanel]]
