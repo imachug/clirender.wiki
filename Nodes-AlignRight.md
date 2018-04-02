@@ -1,3 +1,5 @@
+# clirender / Nodes / &lt;AlignRight&gt;
+
 `<AlignRight>` is a one-node container. It aligns the child to the right of itself.
 
 Attributes:
