@@ -1,4 +1,4 @@
-# [[clirender|Home]] / [[Nodes]] / &lt;Switch&gt;
+# [[clirender|Home]] / [[Usage]] / [[Nodes]] / &lt;Switch&gt;
 
 `<Switch />` can be used inside `<StackPanel>` only. After several nodes were rendered along the main axis, `<Switch />` will return to the beginning of the main axis and jump down along the alternate axis.
 
