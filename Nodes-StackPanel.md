@@ -1,4 +1,4 @@
-# [[clirender|Home]] / [[Nodes]] / &lt;StackPanel&gt;
+# [[clirender|Home]] / [[Usage]] / [[Nodes]] / &lt;StackPanel&gt;
 
 `<StackPanel>` is a container.
 
