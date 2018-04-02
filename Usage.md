@@ -29,3 +29,7 @@ The syntax is just an XML. The document should not be surrounded by `<?xml` tag.
   * [[&lt;AlignRight&gt;|Nodes AlignRight]]
 - [[Defines|Usage Defines]]
 - [[Libraries]]
+  * [[Conditional|Libraries Conditional]]
+  * [[KeyPress|Libraries KeyPress]]
+  * [[Loops|Libraries Loops]]
+  * [[TabSwitch|Libraries TabSwitch]]
