@@ -57,7 +57,7 @@ Pretend the following StackPanel:
 
 `optimize=safe`: If you change the size of B by `3` and change the size of C by `-3`, then B, C and D will be rerendered.
 
-`optimize=agressive`: If you change the size of B by `3` and change the size of C by `-3`, then B and C will be rerendered.
+`optimize=aggressive`: If you change the size of B by `3` and change the size of C by `-3`, then B and C will be rerendered.
 
 ---
 
