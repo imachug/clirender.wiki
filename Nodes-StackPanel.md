@@ -1,4 +1,4 @@
-# clirender / Nodes / &lt;StackPanel&gt;
+# [[clirender|Home]] / [[Nodes]] / &lt;StackPanel&gt;
 
 `<StackPanel>` is a container.
 
