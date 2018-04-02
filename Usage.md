@@ -1,4 +1,4 @@
-# clirender / Usage
+# [[clirender|Home]] / Usage
 
 `clirender` should usually be used with XML. After a valid clirender-XML document is created, it can be rendered like this:
 
