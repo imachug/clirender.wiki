@@ -1,4 +1,4 @@
-# clirender / Nodes / &lt;Text&gt;
+# [[clirender|Home]] / [[Nodes]] / &lt;Text&gt;
 
 `<Text>` is a text container.
 
