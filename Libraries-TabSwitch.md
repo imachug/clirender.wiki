@@ -4,7 +4,7 @@
 <Use lib="TabSwitch" />
 ```
 
-Handles <kbd>[TAB]</kbd> keypresses and changes focus to the next `<Focusable>` item. The current focused item has `:focused=True`.
+Handles <kbd>TAB</kbd> keypresses and changes focus to the next `<Focusable>` item. The current focused item has `:focused=True`.
 
 Example:
 
@@ -22,7 +22,7 @@ Example:
 </StackPanel>
 ```
 
-When you press <kbd>[TAB]</kbd>, `True` jumps to the next button. You should usually use `<If>` to handle focus gracefully:
+When you press <kbd>TAB</kbd>, `True` jumps to the next button. You should usually use `<If>` to handle focus gracefully:
 
 ```xml
 <Define name="Button">
