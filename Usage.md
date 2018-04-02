@@ -1,15 +1,12 @@
 `clirender` should usually be used with XML. After a valid clirender-XML document is created, it can be rendered like this:
 
 ```python
-from clirender.layout import xml_parser, Layout
+from clirender import easyRender
 
 with open("myapp.xml") as f:
     xml = f.read()
 
-root = xml_parser.fromXml(xml)
-
-layout = Layout(root)
-layout.render()
+easyRender(xml)
 ```
 
 
