@@ -1,4 +1,4 @@
-# clirender / Usage / Valeus
+# clirender / Usage / Values
 
 Attributes can be specified for nodes. However, some of them have special meaning.
 
