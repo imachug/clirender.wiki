@@ -1,3 +1,5 @@
+# Usage / Libraries
+
 Libraries are a way to add more functionality to `clirender`. Libraries can be included (or imported) using the following syntax:
 
 ```xml
