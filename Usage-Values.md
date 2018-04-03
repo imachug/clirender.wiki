@@ -2,7 +2,7 @@
 
 Attributes can be specified for nodes. However, some of them have special meaning.
 
-### Inheritable
+## Inheritable
 
 Some of attributes are inheritable, i.e. `name="inherit"` will be parsed as *name=the value of this attrubute of parent*. However, your structure may be deep:
 
@@ -50,7 +50,7 @@ However, `<A>` or `<B>` may not have `name` attribute, or you may want not to ap
 ```
 
 
-### Size
+## Size
 
 Such attributes as `width` and `height` are parsed using special rules.
 
@@ -63,8 +63,13 @@ The keyword `stretch` can be used if the parent is a container adjusting its siz
 Expressions can be used. For example, `stretch * 0.8` means *80% of the size of container along the main axis*.
 
 
-### Color
+## Color
 
 Attributes `bg` and `color` (on most figures) are parsed as colors.
 
 `#RRGGBB` or `#RGB` can be used on terminals supporting 24-bit colors. `black`, `yellow`, `red` and a few other names can be used everywhere. For terminals that don't support 24-bit colors, a fallback should be present: `#RRGGBB | name` (e.g. `#FFF | white`).
+
+
+## Expressions
+
+Sometimes you may want to evaluate an expression. Python-like syntax can be used, and the attribute can prefixed with a colon. Example: `:bg="'#' + 'AB' + 'C'"`. This will work like `bg="#ABC"`.
