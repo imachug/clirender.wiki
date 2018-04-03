@@ -34,3 +34,4 @@ The syntax is just an XML. The document should not be surrounded by `<?xml` tag.
   * [[KeyPress|Libraries KeyPress]]
   * [[Loops|Libraries Loops]]
   * [[TabSwitch|Libraries TabSwitch]]
+  * [[Scrollable|Libraries Scrollable]]
