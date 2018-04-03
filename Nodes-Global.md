@@ -13,7 +13,7 @@ Example:
 </StackPanel>
 ```
 
-It can also be used to define methods (see also: [[Usage Values|Values]]):
+It can also be used to define methods (see also: [[Values|Usage Values]]):
 
 ```xml
 <Global ::getData="sqlQuery('select ...')" />
