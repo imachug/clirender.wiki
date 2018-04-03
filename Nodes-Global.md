@@ -13,7 +13,7 @@ Example:
 </StackPanel>
 ```
 
-It can also be used to define methods (see also: [[Values|Usage Values]]):
+It can also be used to define methods (see also: [Values](https://github.com/imachug/clirender/wiki/Usage-Values#expressions)):
 
 ```xml
 <Global ::getData="sqlQuery('select ...')" />
