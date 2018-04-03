@@ -27,6 +27,7 @@ The syntax is just an XML. The document should not be surrounded by `<?xml` tag.
   * [[&lt;Text&gt;|Nodes Text]]
   * [[&lt;Container&gt;|Nodes Container]]
   * [[&lt;AlignRight&gt;|Nodes AlignRight]]
+  * [[&lt;Global&gt;|Nodes Global]]
 - [[Defines|Usage Defines]]
 - [[Libraries]]
   * [[Conditional|Libraries Conditional]]
