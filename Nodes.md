@@ -5,5 +5,5 @@
 - [[&lt;Switch&gt;|Nodes Switch]]
 - [[&lt;Text&gt;|Nodes Text]]
 - [[&lt;Container&gt;|Nodes Container]]
-- [[&lt;AlignRight&gt;|Nodes AlignRight]
-- [[&lt;Global&gt;|Nodes Global]
+- [[&lt;AlignRight&gt;|Nodes AlignRight]]
+- [[&lt;Global&gt;|Nodes Global]]
