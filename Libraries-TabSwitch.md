@@ -42,7 +42,7 @@ When you press <kbd>TAB</kbd>, `True` jumps to the next button. You should usual
 </StackPanel>
 ```
 
-## &lt;Focusable^gt;
+## &lt;Focusable&gt;
 
 Attributes:
 *None*
