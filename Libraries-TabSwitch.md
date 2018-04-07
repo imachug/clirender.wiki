@@ -42,6 +42,21 @@ When you press <kbd>TAB</kbd>, `True` jumps to the next button. You should usual
 </StackPanel>
 ```
 
+## &lt;Focusable^gt;
+
+Attributes:
+*None*
+
+Events:
+
+1. `onFocus(old)`
+
+Called when the node is focused. `old` is the node that was previously focused. This is not called for pre-focused node (i.e. the first `<Focusable>` node).
+
+2. `onBlur(new)`
+
+Called when another node is focused, and this node was focused before. `new` is the new focused node.
+
 ---
 
 - Dependencies:
