@@ -35,3 +35,4 @@ The syntax is just an XML. The document should not be surrounded by `<?xml` tag.
   * [[Loops|Libraries Loops]]
   * [[TabSwitch|Libraries TabSwitch]]
   * [[Scrollable|Libraries Scrollable]]
+  * [[Events|Libraries Events]]
