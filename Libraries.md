@@ -15,3 +15,4 @@ Libraries can add more nodes, generators, slots, syntax or whatever.
 - [[Loops|Libraries Loops]]
 - [[TabSwitch|Libraries TabSwitch]]
 - [[Scrollable|Libraries Scrollable]]
+- [[Events|Libraries Events]]
