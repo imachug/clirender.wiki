@@ -37,3 +37,4 @@ The syntax is just an XML. The document should not be surrounded by `<?xml` tag.
   * [[Scrollable|Libraries Scrollable]]
   * [[Events|Libraries Events]]
 - [[Node API]]
+- [[Layout API]]
