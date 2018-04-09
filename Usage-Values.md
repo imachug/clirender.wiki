@@ -75,3 +75,23 @@ Attributes `bg` and `color` (on most figures) are parsed as colors.
 Sometimes you may want to evaluate an expression. Python-like syntax can be used, and the attribute can prefixed with a colon. Example: `:bg="'#' + 'AB' + 'C'"`. This will work like `bg="#ABC"`.
 
 You may also define functions via `::name=code` syntax. For example: `<Global ::getData="sqlQuery('select ...')" />`. Here `sqlQuery` is a function from some library. Then you can use `getData()` in `:` and `::` expressions, e.g.: `<For :in="getData()">...</For>`. See also: [[&lt;Global&gt;|Nodes Global]]
+
+---
+
+When you need to pass a function, you may also use `<Method>` tag, e.g.:
+
+```xml
+<MainNode>
+    <Method name="hello">
+        return [0, 1, 2]
+    </Method>
+</MainNode>
+```
+
+This is the same as:
+
+```xml
+<MainNode ::hello="return [0, 1, 2]" />
+```
+
+...but allows multiline functions.
