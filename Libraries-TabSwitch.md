@@ -48,7 +48,7 @@ Attributes:
 
 1. `disabled` (default: *False*)
 
-When the `<Focusable>` node is disabled, it cannot be chosen, and when <kbd>TAB</kbd> is pressed, disabled items are ignored.
+When the `<Focusable>` node is disabled, it cannot be chosen, and when <kbd>TAB</kbd> is pressed, disabled items are ignored. When a node is disabled while being focused, the first focusable node is focused instead.
 
 Events:
 
