@@ -4,7 +4,7 @@
 <Use lib="TabSwitch" />
 ```
 
-Handles <kbd>TAB</kbd> keypresses and changes focus to the next `<Focusable>` item. The current focused item has `:focused=True`.
+Handles <kbd>TAB</kbd> and <kbd>CTRL</kbd><kbd>TAB</kbd> keypresses and changes focus to the next (or previous in case of <kbd>CTRL</kbd><kbd>TAB</kbd>) `<Focusable>` item. The current focused item has `:focused=True`.
 
 Example:
 
