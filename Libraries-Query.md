@@ -4,7 +4,7 @@
 <Use lib="Query" />
 ```
 
-Extends [[Layout API]] by watching nodes, [[defines|Usage Define]] and refs.
+Extends [[Layout API]] by watching nodes, [[defines|Usage Defines]] and refs.
 
 
 ## `byTagName(Layout self, str name) -> list(Element)`
