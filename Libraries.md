@@ -16,3 +16,4 @@ Libraries can add more nodes, generators, slots, syntax or whatever.
 - [[TabSwitch|Libraries TabSwitch]]
 - [[Scrollable|Libraries Scrollable]]
 - [[Events|Libraries Events]]
+- [[Query|Libraries Query]]
