@@ -95,3 +95,8 @@ This is the same as:
 ```
 
 ...but allows multiline functions.
+
+
+## Refs
+
+Each node may have a `ref` attribute. Its value can be used to get element via API. Each reference must be used only once (i.e. only 1 node may have ID).
